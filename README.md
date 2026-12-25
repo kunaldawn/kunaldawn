@@ -3,8 +3,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
-  <img alt="Kunal Dawn — SVP of Engineering @ Bobble AI" src="dark_mode.svg" width="100%">
+  <img alt="Kunal Dawn — SVP of Backend Engineering @ Bobble AI" src="dark_mode.svg" width="100%">
 </picture>
+
+[![Download resume](https://img.shields.io/badge/Resume-Download_PDF-2ea44f?style=flat)](https://github.com/kunaldawn/kunaldawn/raw/main/kunal.dawn.resume.pdf)
+
+### Summary
+
+Hands-on engineering leader specializing in distributed systems and large-scale backend engineering, with 13+ years of multi-technology experience across cloud, GenAI, data platforms, native and GPU development.
+
+- **Management:** Led engineering teams of 20+ across 5 pods, mentored 20+ engineers, and handled OKR planning, architecture reviews, cloud budgets and third-party vendor negotiations.
+- **Expertise:** Distributed systems, high-scale backend engineering in Go, GenAI and LLM services, data platforms, cloud infrastructure (AWS, GCP, Kubernetes), server-side and cloud security, native C++ development for Android and iOS, digital image processing, GPU computing and wireless networking.
+- **Domains:** Real-money gaming, multiplayer gaming, consumer mobile AI, ad tech, subscriptions and payments, product analytics, device test automation and networking research.
+- **Scale and impact:** Systems running at a scale of 1 billion+ requests per day and serving millions of daily active users, with 99.9% uptime and a 50% cloud cost reduction within a year.
 
 ### Career &amp; Education
 
@@ -15,11 +26,268 @@
   <img alt="Kunal Dawn — career and education timeline" src="career_dark.svg" width="100%">
 </picture>
 
+### Professional Experience
+
+<details open>
+<summary><b>SVP of Backend Engineering</b> · Bobble AI · Nov 2021 – Present · Bengaluru</summary>
+
+_The conversational media platform_
+
+**GenAI Platform for Bobble AI Keyboard**
+
+- Built a custom GenAI service from scratch in Go, bringing LLM-powered features to millions of daily active keyboard users
+- Achieved 99.9% uptime with response latency under 3 seconds
+- Designed versioned LLM prompt templates for user inputs, with fallback across multiple LLMs
+- Introduced prompt caching to reduce LLM cost
+- Integrated grounding and search into LLM responses
+- Built in analytics, data collection and monitoring
+
+**Bobble Ads Service**
+
+- Built a high-performance, low-latency ad recommendation engine in Go, serving real-time ads in Bobble AI keyboard placements to millions of daily active users
+- Unified direct ad campaigns and 4+ external ad providers behind a single service
+
+**On-Prem Product Analytics Platform (AWS Redshift Replacement)**
+
+- Architected, benchmarked and maintained an on-prem ClickHouse, Airflow and Superset platform that replaced AWS Redshift for production product analytics
+- Replaced recurring monthly cloud spend (OPEX) with a one-time hardware investment (CAPEX)
+- Built a 3-node high-availability cluster with 100 Gbps QSFP interconnect, using ZFS over JBOD for ClickHouse storage
+- Enabled self-serve analytics and dashboards for internal teams
+
+**Cloud Cost Optimization**
+
+- Cut cloud cost by 50% within a year through a top-down analysis of every infrastructure component
+- Migrated from Elastic Cloud to a self-hosted Elasticsearch cluster on EKS, reducing data egress costs and licensing fees
+- Optimized code hot paths, database bottlenecks, API schemas, network calls, cache hit ratios and object storage policies
+- Isolated GPU workloads on dedicated VMs and moved the rest to event-driven CPU VMs that scale to zero through Pub/Sub
+
+**Core Platform Scale and Reliability**
+
+- Ran the event ingestion system at a scale of 1 billion+ requests per day
+- Raised uptime of business-critical, revenue-generating APIs, including event ingestion, to 99.9%
+- Implemented monitoring and alerting with Prometheus and Grafana
+
+**Cloud Modernization**
+
+- Migrated VM and Docker-based deployments to Kubernetes on GKE (GCP) and EKS (AWS)
+- Eliminated manual console changes by adopting Terraform IaC, with Git as the only path for infrastructure changes
+- Automated infrastructure review, approval and rollout using GitLab CI with self-hosted runners
+
+**Server-Side and Cloud Security**
+
+- Managed server-side security for Bobble AI’s backend services and APIs
+- Managed cloud security across the company’s cloud infrastructure
+
+**Content Recommendation Engine**
+
+- Developed a personalized recommendation engine on Elasticsearch, delivering an infinite content feed based on user share patterns to millions of daily active users
+
+**Subscription Service**
+
+- Launched a subscription service for premium features, integrating Google Play and PhonePe payment APIs
+
+**Engineering Leadership (team of 20+, 5 pods)**
+
+- Led a 20+ member engineering organization across 5 pods while staying hands-on in architecture, design reviews and complex technical problems
+- Personally took new services from initial build to production, then handed them over to pods for long-term ownership
+- Managed third-party vendors, including vendor negotiations
+- Translated quarterly company OKRs into team KRAs, improving delivery through story-point tracking and closer cross-team alignment
+
+**Mentoring**
+
+- Mentored 20+ software engineers over the years, with many growing into senior engineers
+- Upskilled engineers in AI integration, security, server-side engineering, distributed systems, system design and cloud best practices
+
+**Tech** — Languages: Go, Python, Bash | GenAI: LLM integration, prompt versioning, multi-LLM fallback, prompt caching, grounding and search | Data: ClickHouse, Elasticsearch, Airflow, Superset, Pub/Sub | Cloud: GCP, AWS, Kubernetes (GKE, EKS), Terraform, Docker, GitLab CI, Proxmox, ZFS | Observability: Prometheus, Grafana
+
+</details>
+
+<details>
+<summary><b>Engineering Manager (Pocket52)</b> · Gameskraft · Mar 2021 – Oct 2021 · Bengaluru</summary>
+
+_Online real-money gaming_
+
+**Engineering Management**
+
+- Managed a team of 6+ backend engineers across the Call Break and Pocket52 poker platforms
+
+**Call Break Real-Money Game Engine**
+
+- Co-developed a server-authoritative, real-money Call Break game engine from scratch in Go
+- Delivered intelligent matchmaking and fraud detection as part of the engine
+- Ran the platform on AWS and Kubernetes, with MongoDB and Redis
+
+**Pocket52 Poker Platform Operations**
+
+- Led server-side operations and scalability for the Pocket52 poker platform, maintaining 99.9% uptime
+- Implemented distributed tracing and real-time monitoring using Elasticsearch, Prometheus and Grafana
+
+**Tech** — Languages: Go | Data: MongoDB, Redis, Elasticsearch | Cloud: AWS, Kubernetes | Observability: Prometheus, Grafana, distributed tracing
+
+</details>
+
+<details>
+<summary><b>Co-Founder and CTO</b> · CloudFeather Games · Jul 2020 – Mar 2021 · Bengaluru</summary>
+
+_Multiplayer hyper-casual gaming platform_
+
+**Multiplayer Game Engine**
+
+- Architected and built a server-authoritative multiplayer engine from scratch in Go for hyper-casual games
+- Designed distributed game services, including lobby, matchmaking and tournaments
+- Created a reusable platform on which multiple games could be developed quickly
+
+**Games and Developer SDKs**
+
+- Developed multiplayer hyper-casual games on top of the engine
+- Designed SDKs for game developers to integrate their games with the platform
+
+**Cloud Infrastructure and DevOps**
+
+- Deployed the platform on GCP with Kubernetes, using MongoDB and Redis for data storage and caching
+- Managed the complete cloud infrastructure as code (IaC) with Terraform
+- Automated build and deployment through GitLab CI/CD
+- Implemented monitoring with Prometheus and Grafana
+
+**Tech** — Languages: Go | Data: MongoDB, Redis | Cloud: GCP, Kubernetes, Terraform, GitLab CI/CD | Observability: Prometheus, Grafana
+
+</details>
+
+<details>
+<summary><b>Vice President of Engineering</b> · Pocket52 · Sep 2018 – Jun 2020 · Bengaluru</summary>
+
+_Online real-money poker platform_
+
+**Cloud Game Server and Poker Engine**
+
+- Architected and built the cloud game server from scratch in Go, with a server-authoritative game engine
+- Designed the core platform services, including lobby, matchmaking and wallet
+- Developed support for poker tournaments
+
+**Certified Random Number Generator (RNG)**
+
+- Developed a certified RNG that uses lava lamps as its physical entropy source
+
+**Cloud Infrastructure and SRE**
+
+- Led gaming cloud infrastructure and SRE on AWS, running containers on Kubernetes and Docker Swarm
+- Implemented monitoring and distributed tracing with Prometheus, Grafana and Jaeger
+- Automated build and deployment through GitLab CI/CD
+
+**B2B Integrations and Data Analytics**
+
+- Delivered platform integrations for multiple B2B clients
+- Architected and developed the data analytics solution
+- Led technology validation and product integration across projects
+
+**Tech** — Languages: Go, Python | Data: MongoDB, Redis | Cloud: AWS, Kubernetes, Docker Swarm, GitLab CI/CD | Observability: Prometheus, Grafana, Jaeger
+
+</details>
+
+<details>
+<summary><b>Research Development Lead</b> · Bobble AI · Dec 2015 – Aug 2018 · New Delhi</summary>
+
+_The conversational media platform_
+
+**Core Native Library and Architecture**
+
+- Architected Bobble Keyboard’s native C++ library, giving Android and iOS builds a single shared codebase
+- Started by porting the existing Bobble Head engine to C++, then grew it into the full core library behind the keyboard
+- Implemented the GPGPU pipeline, GPU-accelerated head engines, animation rendering, encryption, API protection, stack trace and assertion modules
+
+**GPGPU Pipeline API**
+
+- Developed a GPGPU pipeline API on OpenGL ES 2.0 for high-speed execution of parallel algorithms on Android and iOS GPUs
+
+**Real-Time Bobble Head Engine (Gen 1 and Gen 2)**
+
+- Developed two generations of the GPU-accelerated Bobble Head rendering engine
+
+**Real-Time Camera Filters and FX Scripting Language**
+
+- Developed a GPU-accelerated real-time camera filter API and contributed 100+ filters
+- Designed Bobble FX, a scripting language for programming complex filter composition pipelines
+
+**Animation Rendering API**
+
+- Developed a GPU-accelerated API for rendering animated content on Android and iOS, using VP8, VP9, WebM, FFmpeg and x264
+
+**High-Speed GIF Encoder**
+
+- Developed a high-speed GIF encoder for Android and iOS, outperforming known open-source encoders
+- Created an in-house dithering algorithm for the encoder
+
+**Data Security and Serialization APIs**
+
+- Developed native encryption and decryption APIs for keyboard data
+- Developed compression, serialization and deserialization APIs for anonymous data
+
+**Test Automation Manager**
+
+- Developed a test automation system for benchmarking, instrumentation and sanity testing
+- Built a Python engine to prepare and run tests on connected Android devices and generate reports
+- Built a Java runtime for UI automation and instrumentation tests
+
+**Build CI Pipeline**
+
+- Developed the CI pipeline for all Android and native builds, automating build checks, test runs and artifact generation
+
+**Internal Analytics Dashboard (V1)**
+
+- Developed the first front end of the internal dashboard, providing data interaction and visualization on top of the analytics API
+
+**Tech** — Languages: C++, C, GLSL, Java, Python, Bash, Groovy, JavaScript | Graphics and media: OpenGL ES 2.0, GLM, FFmpeg, x264, VP8, VP9, WebM | Mobile and native: Android NDK, Android SDK, JNI, CMake, Cython, UI Automator, ADB | CI and tooling: Jenkins, Docker, QEMU, Google APIs
+
+</details>
+
+**SRM Technologies** · Oct 2013 – Dec 2015 · Japan<br>
+Clients: Sony Mobile Communications, NEC
+
+<details>
+<summary><b>Senior Technical Consultant</b> · Sony Mobile Communications · Jun 2014 – Dec 2015 · Tokyo, Japan</summary>
+
+**Android UI Automation Framework**
+
+- Developed a new UI automation framework for Android L and M, covering OS features and the bundled app stack on unreleased devices
+- Ran automated UI and system integration tests remotely, around the clock, on 20+ physical devices
+- Automated the full test cycle, from flashing new OS builds onto devices to uploading test reports
+- Maintained and enhanced the existing framework for proprietary devices running custom Android builds
+
+**Tech** — Languages: Java, Python, Bash, Gradle scripting | Android: Android SDK, Android Instrumentation and Acceptance Testing, proprietary Sony SDK and UI automation framework | Tooling: Jenkins, Gerrit, Eclipse
+
+</details>
+
+<details>
+<summary><b>Technical Consultant</b> · NEC · Oct 2013 – Jul 2014 · Kawasaki, Japan</summary>
+
+**Shared Information Infrastructure Software**
+
+- Developed an Android and Linux protocol stack combining pub-sub and delay-tolerant networking (DTN)
+- Implemented the DTN protocol natively within the IEEE 802.11 stack, so devices could share information without fixed network infrastructure
+- Deployed the software on 600+ NEC tablets and field-tested it on the SRM University campus
+- Built the Android and desktop applications for teachers and students to exchange information and news
+- Simulated network nodes to analyze Wi-Fi signal strength, collisions and packet movement probability
+
+**Tech** — Languages: Java, C++, C | Platforms: Android SDK/NDK, JavaFX | Network: 802.11, DTN, pub-sub
+
+</details>
+
+<details>
+<summary><b>Research Intern</b> · NEC Electronics · May 2012 – Oct 2012 · Japan</summary>
+
+**Ferry-Assisted Delay/Disruption-Tolerant Networks (DTN)**
+
+- Investigated ferry-assisted DTN systems, where mobile nodes carry messages between isolated networks
+- Developed simulation models and analyzed system behavior under intermittent connectivity
+- Co-authored a research paper on the findings, published as an IEICE technical report
+
+</details>
+
 ### Publications
 
 - **2015** · Investigation of Educational Content Delivery in Villages Using Bus Assisted DTN and its Simulation Analysis — _CiiT Int'l Journal of Networking & Communication Engineering, Vol. 7(2)_
-- **2013** · [Analysis of Cooperation of Node Movement and its Effects on Messaging Delay in DTN Systems](https://cir.nii.ac.jp/crid/1520290884246514304) — _IEICE Technical Report, NS2012-138 (with H. Wakayama, M. Ogawa; NEC, Japan)_
 - **2013** · [Graphical Authentication Using Region Based Graphical Password](https://doi.org/10.47893/ijcsi.2013.1125) — _Int'l Journal of Computer Science & Informatics_
+- **2012** · [Analysis of Cooperation of Node Movement and its Effects on Messaging Delay in DTN Systems](https://cir.nii.ac.jp/crid/1520290884246514304) — _IEICE Technical Report, NS2012-138 (with H. Wakayama, M. Ogawa; NEC, Japan)_
 - **2012** · [A Novel Gesture Based Graphical Authentication Using Bounding Box and Corner Detection Algorithm](https://doi.org/10.1109/ICCSP.2012.6208405) — _Int'l Conference on Communication and Signal Processing (ICCSP), IEEE_
 - **2010** · Performance Comparisons of Single &amp; Multipath Routing Protocol over MANETs — _Int'l Journal of Computer Science & Information Technology, Vol. 3(1)_
 - **2010** · A Cryptosystem Based on Elliptic Curve Cryptography — _Int'l Journal of Computer Science & Information Technology, Vol. 3(1)_
@@ -27,6 +295,7 @@
 
 ### Connect
 
+[![Download resume](https://img.shields.io/badge/Resume-Download_PDF-2ea44f?style=flat)](https://github.com/kunaldawn/kunaldawn/raw/main/kunal.dawn.resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kunal--dawn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kunal-dawn)
 [![YouTube](https://img.shields.io/badge/YouTube-kunaldawn-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/c/kunaldawn)
 

@@ -21,18 +21,18 @@ ROOT = os.path.dirname(HERE)
 LOGOS_JSON = os.path.join(HERE, "career_logos.json")
 
 # (key, org, role, years, location) — key "SECTION" marks a section header row.
-# Pocket52 and Bobble AI each appear twice (two separate tenures).
+# Titles and dates mirror kunal.dawn.resume.pdf; Bobble AI appears twice (two tenures).
 TIMELINE = [
     ("SECTION", "Experience", "", "", ""),
-    ("bobble", "Bobble AI", "SVP of Engineering", "2021 — Present", "Bangalore, India"),
-    ("gameskraft", "Gameskraft", "Engineering Manager", "2021 — 2021", "Bangalore, India"),
-    ("pocket52", "Pocket52", "Lead Architect", "2021 — 2021", "Bangalore, India"),
-    ("cloudfeather", "CloudFeather Games", "Co-Founder & CTO", "2020 — 2021", "Bangalore, India"),
-    ("pocket52", "Pocket52", "VP of Engineering · Technology Architect", "2018 — 2020", "Bangalore, India"),
-    ("bobble", "Bobble AI", "Research & Development Lead", "2015 — 2018", "Delhi NCR, India"),
-    ("sony", "Sony Mobile Communications", "System Verification Engineer", "2014 — 2015", "Tokyo, Japan"),
-    ("srmtech", "SRM Technologies", "Sr. Technical Consultant", "2013 — 2015", "Tokyo, Japan"),
-    ("nec", "NEC Corporation", "Technical Consultant · Intern", "2012 — 2014", "Kawasaki, Japan"),
+    ("bobble", "Bobble AI", "SVP of Backend Engineering", "Nov 2021 — Present", "Bengaluru, India"),
+    ("gameskraft", "Gameskraft", "Engineering Manager (Pocket52)", "Mar 2021 — Oct 2021", "Bengaluru, India"),
+    ("cloudfeather", "CloudFeather Games", "Co-Founder and CTO", "Jul 2020 — Mar 2021", "Bengaluru, India"),
+    ("pocket52", "Pocket52", "Vice President of Engineering", "Sep 2018 — Jun 2020", "Bengaluru, India"),
+    ("bobble", "Bobble AI", "Research Development Lead", "Dec 2015 — Aug 2018", "New Delhi, India"),
+    ("srmtech", "SRM Technologies", "Clients: Sony Mobile Communications, NEC", "Oct 2013 — Dec 2015", "Japan"),
+    ("sony", "Sony Mobile Communications", "Senior Technical Consultant · via SRM Technologies", "Jun 2014 — Dec 2015", "Tokyo, Japan"),
+    ("nec", "NEC", "Technical Consultant · via SRM Technologies", "Oct 2013 — Jul 2014", "Kawasaki, Japan"),
+    ("nec", "NEC Electronics", "Research Intern", "May 2012 — Oct 2012", "Japan"),
     ("SECTION", "Education", "", "", ""),
     ("srm_univ", "SRM University", "M.Tech, Computer Science & Engineering · 3rd Rank", "2011 — 2013", "Chennai, India"),
     ("smit", "Sikkim Manipal Institute of Technology", "B.Tech, Computer Science & Engineering", "2007 — 2011", "Sikkim, India"),

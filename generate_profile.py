@@ -91,9 +91,9 @@ FACE = [
 # ---------------------------------------------------------------------------
 INFO = {
     "handle": f"{USER}@github",
-    "role": "SVP of Engineering",
+    "role": "SVP of Backend Engineering",
     "company": "Bobble AI",
-    "location": "Bangalore, India",
+    "location": "Bengaluru, India",
     "focus": "Backend / Distributed Systems / Agentic AI",
     "languages": "Go / Python / C / C++ / Rust",
     "infra": "GCP / AWS / On-Prem",
